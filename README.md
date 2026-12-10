@@ -96,6 +96,8 @@ If you take notes in Obsidian or Markdown and want to share, print, or study the
 
 ## Installation
 
+**[⬇️ Download Latest Version v1.10.4](https://github.com/AsadullahAtik/md2pdf/releases/latest)**
+
 1. Download the Setup `.exe` from the link above.
 2. Double-click it and follow the installer steps.
 3. Launch **md2pdf** from the Desktop or Start menu shortcut.
@@ -133,7 +135,7 @@ Download the latest Setup file from this page and run it. It installs over the o
 
 ## Report a Bug or Request a Feature
 
-Open an issue in the **Issues** tab of this repository. If the app feels slow, attach the file `%APPDATA%\md2pdf-notes\perf.log`.
+If you find a bug or have a feature request, Open an issue in the **Issues** tab of this repository. If the app feels slow, attach the file `%APPDATA%\md2pdf-notes\perf.log`.
 
 ## Author
 
