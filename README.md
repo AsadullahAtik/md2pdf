@@ -4,6 +4,10 @@
 
 Built by **Asadullah Atik**. Current version: **v1.10.4**
 
+![Write mode: live preview](docs/demo.gif)
+
+▶️ [Watch the demo video](docs/demo.mp4)
+
 ## ⬇️ Download md2pdf for Windows
 
 **[Download md2pdf-by-Asadullah-Atik-Setup-1.10.4.exe](https://drive.google.com/file/d/1SkApXJu_YXf-KgLRIORULBD2AxFL1DDb/view?usp=drive_link)** (hosted on Google Drive)
@@ -13,6 +17,28 @@ Requirements: Windows 10 or 11 (64-bit). Chrome or Edge is **not** required; the
 ## Why md2pdf?
 
 If you take notes in Obsidian or markdown and want to share, print, or study them as clean PDFs, most converters produce plain, unstyled output. md2pdf turns your notes into stylish PDFs with themes, colored callouts, and a table of contents, without needing LaTeX, Pandoc, or any command-line setup.
+
+## Screenshots
+
+### Write mode
+![Write mode](docs/images/hero.png)
+
+### PDF output
+![PDF output](docs/images/pdf-output.png)
+
+### Convert mode
+![Convert mode](docs/images/convert-mode.png)
+
+### Themes
+![Themes](docs/images/themes.png)
+
+### Theme editor
+![Theme editor](docs/images/theme-editor.png)
+
+### Vault browser
+![Vault browser](docs/images/vault-browser.png)
+
+
 
 ## Features
 
