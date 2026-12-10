@@ -1,6 +1,6 @@
-# md2pdf: Obsidian Markdown to PDF Converter for Windows (Free Desktop App)
+# md2pdf: Markdown to PDF Converter for Windows (Free Desktop App)
 
-**md2pdf** is a Windows desktop app that converts **Obsidian Markdown notes into beautiful, colorful, modern PDFs**. It supports Obsidian callouts, wikilinks, tags, syntax-highlighted code blocks, math (KaTeX), Mermaid diagrams, tables, task lists, Bengali text, and your own signature, with a built-in Markdown editor and live PDF preview.
+**md2pdf** is a Windows desktop app that converts **Markdown notes into beautiful, colorful, modern PDFs**. It supports Obsidian callouts, wikilinks, tags, syntax-highlighted code blocks, math (KaTeX), Mermaid diagrams, tables, task lists, Bengali text, and your own signature, with a built-in Markdown editor and live PDF preview.
 
 Built by **Asadullah Atik**. Current version: **v1.10.4**
 
@@ -16,7 +16,7 @@ Requirements: Windows 10 or 11 (64-bit). Chrome or Edge is **not** required; the
 
 ## Why md2pdf?
 
-If you take notes in Obsidian or markdown and want to share, print, or study them as clean PDFs, most converters produce plain, unstyled output. md2pdf turns your notes into stylish PDFs with themes, colored callouts, and a table of contents, without needing LaTeX, Pandoc, or any command-line setup.
+If you take notes in Obsidian or Markdown and want to share, print, or study them as clean PDFs, most converters produce plain, unstyled output. md2pdf turns your notes into stylish PDFs with themes, colored callouts, and a table of contents, without needing LaTeX, Pandoc, or any command-line setup.
 
 ## Screenshots
 
@@ -77,7 +77,7 @@ If you take notes in Obsidian or markdown and want to share, print, or study the
 - **Mistakes summary page:** collects all `[!mistake]` callouts onto one page
 
 ### Vault browser
-- Open your Obsidian vault, search note titles and content, and filter by tags
+- Open your vault, search note titles and content, and filter by tags
 
 ### Performance
 - Multi-threaded rendering for fast conversion, even for very long notes
@@ -90,7 +90,7 @@ If you take notes in Obsidian or markdown and want to share, print, or study the
 
 > **Windows SmartScreen warning:** The app is not signed with a paid code-signing certificate, so Windows may show "Windows protected your PC" or "Unknown publisher". Click **More info → Run anyway** to continue.
 
-## How to Convert Obsidian Notes to PDF
+## How to Convert Markdown Notes to PDF
 
 1. Open md2pdf.
 2. Drag and drop your `.md` files or a folder into the window.
