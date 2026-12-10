@@ -10,7 +10,7 @@ Built by **Asadullah Atik**. Current version: **v1.10.4**
 
 ## ⬇️ Download md2pdf for Windows
 
-**[Download md2pdf-by-Asadullah-Atik-Setup-1.10.4.exe](https://drive.google.com/file/d/1SkApXJu_YXf-KgLRIORULBD2AxFL1DDb/view?usp=drive_link)** (hosted on Google Drive)
+**[⬇️ Download Latest Version v1.10.4](https://github.com/AsadullahAtik/md2pdf/releases/latest)**
 
 Requirements: Windows 10 or 11 (64-bit). Chrome or Edge is **not** required; the PDF engine is built into the app.
 
@@ -43,13 +43,25 @@ If you take notes in Obsidian or Markdown and want to share, print, or study the
 ## Features
 
 ### Markdown to PDF conversion
-- Convert a single note, multiple notes, or an entire folder by drag and drop
-- Merge many notes into **one PDF**, with each note as a chapter
-- Table of contents with accurate page numbers
-- Cover page, header and footer, watermark, page backgrounds, bookmarks
-- Alphabetical index of headings and bold terms
-- Print-friendly mode (white background, grayscale, light code blocks)
-- A4, A5, Letter, Legal, A3, portrait or landscape
+## ✨ Features
+- Convert a single note, multiple notes, or an entire folder into PDF using drag and drop.
+- Merge multiple notes into **one PDF**, with each note as a separate chapter.
+- Table of contents with accurate page numbers.
+- Full Obsidian callout support with customizable callouts.
+- Wikilinks, tags, and embedded images support.
+- Mathematical equations rendered using KaTeX.
+- Mermaid diagram support.
+- Syntax-highlighted code blocks.
+- Multiple PDF themes and customization options.
+- Built-in Markdown editor with live PDF preview.
+- Customizable cover pages, headers, footers, watermarks, page backgrounds, and bookmarks.
+- Alphabetical index of headings and bold terms.
+- Print-friendly mode with white backgrounds, grayscale output, and light code blocks.
+- Multiple paper sizes: A4, A5, Letter, Legal, and A3.
+- Portrait and landscape page orientations.
+- Bengali (বাংলা) text support.
+- Keyboard shortcuts for faster and more convenient navigation.
+
 
 ### Obsidian syntax support
 - Callouts (`> [!note]`, `[!tip]`, `[!bug]`, `[!mistake]`, `[!example]`, and more), plus your own custom callouts
