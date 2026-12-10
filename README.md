@@ -12,7 +12,7 @@ Requirements: Windows 10 or 11 (64-bit). Chrome or Edge is **not** required; the
 
 ## Why md2pdf?
 
-If you take notes in Obsidian and want to share, print, or study them as clean PDFs, most converters produce plain, unstyled output. md2pdf turns your notes into stylish PDFs with themes, colored callouts, and a table of contents, without needing LaTeX, Pandoc, or any command-line setup.
+If you take notes in Obsidian or markdown and want to share, print, or study them as clean PDFs, most converters produce plain, unstyled output. md2pdf turns your notes into stylish PDFs with themes, colored callouts, and a table of contents, without needing LaTeX, Pandoc, or any command-line setup.
 
 ## Features
 
