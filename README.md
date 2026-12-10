@@ -1,6 +1,6 @@
 # md2pdf by Asadullah Atik — MarkDown note → Modern PDF
 
-Obsidian-এর `.md` note থেকে **colorful, stylish, customizable PDF** বানানোর নিজস্ব CLI টুল।
+MarkDown `.md` note থেকে **colorful, stylish, customizable PDF** বানানোর নিজস্ব CLI টুল।
 কোড (syntax highlight), callout, math, mermaid diagram, table, task list, বাংলা লেখা, signature — সব সাপোর্ট করে।
 
 ```
