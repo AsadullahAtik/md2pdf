@@ -40,10 +40,9 @@ If you take notes in Obsidian or Markdown and want to share, print, or study the
 
 
 
-## Features
+## ✨Features
 
 ### Markdown to PDF conversion
-## ✨ Features
 - Convert a single note, multiple notes, or an entire folder into PDF using drag and drop.
 - Merge multiple notes into **one PDF**, with each note as a separate chapter.
 - Table of contents with accurate page numbers.
@@ -62,6 +61,26 @@ If you take notes in Obsidian or Markdown and want to share, print, or study the
 - Bengali (বাংলা) text support.
 - Keyboard shortcuts for faster and more convenient navigation.
 
+### ✨Advanced PDF Styling & Customization
+
+Create beautiful and professional PDFs from Markdown using **HTML + inline CSS**.
+
+**Supported Features**
+- **Cards** — Gradient backgrounds, box shadows, rounded corners, glassmorphism style
+- **Tables** — Colored headers, zebra-striped rows, custom borders, cell alignment
+- **Typography** — Custom font size, line-height, letter-spacing, colors, and rainbow text
+- **Code Blocks** — Dark theme, language labels, and custom styling
+- **Page Design** — Custom cover pages, headers, footers, and page numbers
+- **Study Components** — Important, Warning, Tip, Definition, and Example cards
+- **Extra Effects** — Progress bars, badges/status pills, gradient buttons, highlight text, metric cards, and quote boxes
+
+**Recommended Practices**
+- Keep HTML blocks reasonably small and separate
+- Prefer `display: grid` or `<table>` for multi-column layouts
+- Avoid very deep nesting and complex `flex` structures
+- Test complex designs in the live preview before exporting
+
+Turn your notes into clean, textbook-style study materials instead of plain PDFs.
 
 ### Obsidian syntax support
 - Callouts (`> [!note]`, `[!tip]`, `[!bug]`, `[!mistake]`, `[!example]`, and more), plus your own custom callouts
