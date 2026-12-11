@@ -132,120 +132,6 @@ Turn your notes into clean, textbook-style study materials instead of plain PDFs
 
 To write notes inside the app, click **Write**, type your Markdown, and press `Ctrl+P` to export a PDF.
 
-## 🖥 Desktop app
-
-**Requirements:** Windows 10 or 11 (64-bit). Chrome or Edge is **not** required, the PDF engine is built into the app.
-
-Download the Windows installer from the [Releases page](https://github.com/AsadullahAtik/md2pdf-v1.10.4-setup/releases).
-Windows may show an "Unknown publisher" warning because the app is not code-signed.
-
-Run from source:
-
-```bash
-git clone https://github.com/AsadullahAtik/md2pdf.git
-cd md2pdf
-npm install
-npm run app          # opens the app
-npm run dist         # builds the Windows installer into dist/
-```
-
-**Convert mode**: drag and drop `.md` files or folders, pick a theme, press *Convert*.
-**Write mode**: write notes right inside the app. Select text and a callout bar appears. Press **Ctrl+P** to make the PDF.
-
-Useful Write mode shortcuts:
-
-| Shortcut | Action |
-|---|---|
-| Ctrl+B / I / E / K | Bold / italic / inline code / link |
-| Ctrl+1 / 2 / 3 | Heading 1 / 2 / 3 |
-| Alt+1 … Alt+9 | Turn the selection into a callout (Mistake, Bug, Tip, Note, Example, …) |
-| Ctrl+Shift+X / L / O | Checkbox / bullet / numbered list |
-| Ctrl+Shift+M / T | Code block / table |
-| Ctrl+F | Find and replace |
-| F11 | Focus mode |
-| Ctrl+P | Make PDF |
-
-Press **Shortcuts** in the app for the full list.
-
-## 💻 Command-line (CLI)
-
-You don't need the desktop app to convert notes. The same engine runs from the terminal, which is handy for scripts, batch conversion and automation.
-
-### Install
-
-```bash
-git clone https://github.com/AsadullahAtik/md2pdf.git
-cd md2pdf
-npm install
-npm link          # makes the `md2pdf` command available everywhere
-```
-
-Without `npm link` you can run it as `node bin/md2pdf.js <note.md>`.
-
-### Quick start
-
-```bash
-md2pdf note.md                                   # note.pdf next to the note
-md2pdf note.md -t sunset --toc --cover           # pick a theme, add TOC + cover
-md2pdf notes/ -r -o pdfs/                        # a whole folder, sub-folders too
-md2pdf ch1.md ch2.md ch3.md --merge --merge-title "DSA notes" --toc
-md2pdf note.md -w                                # watch mode: rebuilds on every save
-```
-
-### Common options
-
-| Option                                         | What it does                                                                           |
-| ---------------------------------------------- | -------------------------------------------------------------------------------------- |
-| `-o, --out <file\|dir>`                        | Output PDF file, or folder when converting many notes                                  |
-| `-t, --theme <name\|file>`                     | `aurora` (default), `forest`, `midnight`, `paper`, `sunset`, or your own `.theme.json` |
-| `-r, --recursive`                              | Also convert notes in sub-folders                                                      |
-| `--toc` / `--cover`                            | Add a table of contents / cover page                                                   |
-| `--merge`                                      | Put all notes in one PDF, one chapter per note                                         |
-| `--digest`                                     | Summary page of all `[!mistake]` callouts (or `--digest mistake,warning`)              |
-| `--index`                                      | Alphabetical index of headings and **bold terms**                                      |
-| `--header-left/-center/-right`, `--footer-…`   | Header/footer text. `{title}`, `{page}` and `{pages}` work                             |
-| `--signature <text>`                           | Your name at the end of the PDF                                                        |
-| `--watermark <text>`                           | Faint text on every page                                                               |
-| `--code-style dark\|light`, `--line-numbers`   | Code block look                                                                        |
-| `--background dots\|grid\|lines\|color\|image` | Page background                                                                        |
-| `--print-friendly`                             | White page, greys instead of colours (saves ink)                                       |
-| `--page A4\|A5\|Letter…`, `--landscape`        | Page size and orientation                                                              |
-| `--page-break h1\|h2`, `--keep-together`       | Control page breaks                                                                    |
-| `-w, --watch`                                  | Rebuild automatically on changes                                                       |
-
-Run `md2pdf --help` for the complete list.
-
-### More examples
-
-```bash
-md2pdf note.md --footer-left "Algorithms · {title}" --footer-right "Page {page} of {pages}"
-md2pdf algo.md --index --watermark "DRAFT" --background dots --page-break h2
-md2pdf algo.md --code-style light --line-numbers --code-size large
-md2pdf ./notes -r --merge -o ./pdf --digest
-```
-
-### Your own theme and saved options
-
-Built in: `aurora` (default), `sunset`, `forest`, `midnight` (dark), `paper` (print friendly).
-Sample PDFs are in `examples/previews/`.
-
-```bash
-md2pdf --list-themes             # show built-in themes
-md2pdf --init-theme my           # creates my.theme.json, edit colours/fonts, then:
-md2pdf note.md -t my
-md2pdf --init-config             # saves your favourite options so you don't retype them
-```
-A theme file only needs the keys you want to change:
-
-```json
-{
-  "extends": "aurora",
-  "colors": { "primary": "#14b8a6", "secondary": "#a855f7" },
-  "signature": { "enabled": true, "name": "Atik", "title": "CSE Student" }
-}
-```
-In the desktop app you can do the same visually with **Edit this theme**.
-
 
 ## FAQ
 
@@ -267,17 +153,6 @@ Currently only a Windows installer is available.
 **How do I update?**
 Download the latest Setup file from this page and run it. It installs over the old version.
 
-## Troubleshooting
-
-|Problem|Fix|
-|---|---|
-|Windows shows "Windows protected your PC"|Click **More info → Run anyway**. The app is not code-signed.|
-|App feels slow on a very long note|Check `%APPDATA%\md2pdf-notes\perf.log` and attach it to an issue|
-|Images not found in the PDF|Check the image name, or open the folder that contains your attachments|
-|Mermaid shows "Syntax error"|Fix the code inside that ` ```mermaid ` block|
-|Bengali text looks broken|Bengali font (Hind Siliguri) is bundled. Report it with a sample note if it still happens|
-|CLI: `Could not find Chrome`|Install Chrome or Edge, or pass `--chrome <path>`|
-|CLI: `md2pdf` command not found|Run `npm link` again inside the project folder, or use `node bin/md2pdf.js`|
 
 ## Report a Bug or Request a Feature
 
@@ -288,7 +163,7 @@ If you find a bug or have a feature request, Open an issue in the **Issues** tab
 
 **Asadullah Atik**: [GitHub @AsadullahAtik](https://github.com/AsadullahAtik)
 
-© 2026 Asadullah Atik. All rights reserved.
+© 2026 Asadullah Atik.
 
 ## License
 
