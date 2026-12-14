@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in md2pdf does not work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The more detail you give, the faster it can be fixed.
+        Please search the existing issues first.
+  - type: input
+    id: version
+    attributes:
+      label: md2pdf version
+      description: Shown in the app (Help / About) or on the installer you downloaded.
+      placeholder: "v1.12.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Write mode (editor / live preview)
+        - Convert mode (PDF output)
+        - Theme editor
+        - Vault browser
+        - Installer / update
+        - Command line (CLI)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem. What did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Write mode
+        2. Type ...
+        3. Press ...
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Markdown that causes it (if it is about a note)
+      description: Paste a small example. Remove private text.
+      render: markdown
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 23H2"
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots, screen recording or perf.log
+      description: |
+        Drag files here. If the app feels slow, attach `%APPDATA%\md2pdf-notes\perf.log`.
